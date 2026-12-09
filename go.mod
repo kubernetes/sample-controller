@@ -8,10 +8,10 @@ godebug default=go1.26
 
 require (
 	golang.org/x/time v0.15.0
-	k8s.io/api v0.0.0-20261204175404-9b78ed0962cb
-	k8s.io/apimachinery v0.0.0-20261204174032-5614d8ea46d8
-	k8s.io/client-go v0.0.0-20261204182210-4adab2d54937
-	k8s.io/code-generator v0.0.0-20261204183939-4d219c651a86
+	k8s.io/api v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
+	k8s.io/code-generator v0.37.4
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9ee9ad
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
